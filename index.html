@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Mod | Minecraft Client</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: #0d1117;
+            color: #c9d1d9;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        h1 {
+            color: #58a6ff;
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #8b949e;
+            margin-bottom: 40px;
+        }
+        
+        .card {
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 20px;
+        }
+        
+        .card h2 {
+            color: #79c0ff;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: #238636;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        
+        .btn:hover {
+            background: #2ea043;
+        }
+        
+        .btn-discord {
+            background: #5865F2;
+        }
+        
+        .btn-discord:hover {
+            background: #4752C4;
+        }
+        
+        code {
+            background: #21262d;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-family: monospace;
+            color: #ff7b72;
+        }
+        
+        .stats {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin: 30px 0;
+        }
+        
+        .stat {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #58a6ff;
+        }
+        
+        .stat-label {
+            color: #8b949e;
+            font-size: 0.9rem;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #8b949e;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔥 Meu Mod</h1>
+        <p class="subtitle">Um mod PvP e utilitário para Minecraft 1.8.9</p>
+        
+        <div class="stats">
+            <div class="stat">
+                <div class="stat-number" id="downloads">0</div>
+                <div class="stat-label">Downloads</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">1.8.9</div>
+                <div class="stat-label">Versão</div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2>📥 Download & Instalação</h2>
+            <ol style="margin-left: 20px; color: #c9d1d9;">
+                <li>Baixe a última versão <a href="#" class="btn">AQUI</a></li>
+                <li>Baixe o <a href="#">Essential</a></li>
+                <li>Instale o <a href="#">Forge 1.8.9</a></li>
+                <li>Coloque os arquivos JAR em <code>.minecraft/mods</code></li>
+                <li>Pressione <code>Left Shift</code> no jogo para abrir o GUI!</li>
+            </ol>
+        </div>
+        
+        <div class="card">
+            <h2>✨ Funcionalidades</h2>
+            <ul style="margin-left: 20px; color: #c9d1d9;">
+                <li>AutoClicker configurável</li>
+                <li>Reach ajustável</li>
+                <li>Scaffold + SafeWalk</li>
+                <li>HUD customizável</li>
+                <li>Animações suaves</li>
+            </ul>
+        </div>
+        
+        <div class="card" style="text-align: center;">
+            <h2>💬 Precisa de ajuda?</h2>
+            <p style="margin-bottom: 15px;">Entre no nosso Discord para suporte!</p>
+            <a href="#" class="btn btn-discord">Discord</a>
+        </div>
+        
+        <footer>
+            <p>Feito com ❤️ | Hospedado no GitHub Pages</p>
+        </footer>
+    </div>
+    
+    <script>
+        // Simula contador de downloads
+        let downloads = 15420;
+        document.getElementById('downloads').textContent = downloads.toLocaleString();
+    </script>
+</body>
+</html>
